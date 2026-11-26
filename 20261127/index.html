@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>幼教市场周报 第29期 · ECE Market Intelligence 2026-11-27 | West Shore Furniture</title>
+<style>
+  :root {
+    --navy: #061b31;
+    --navy-light: #0d253d;
+    --slate: #64748d;
+    --slate-dark: #273951;
+    --border: #e5edf5;
+    --white: #ffffff;
+    --warm-bg: #f8f9fb;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-light: #eff6ff;
+    --gold: #b8860b;
+    --gold-light: #fef9e7;
+    --red: #dc2626;
+    --red-light: #fef2f2;
+    --green: #16a34a;
+    --green-light: #f0fdf4;
+    --amber: #d97706;
+    --amber-light: #fffbeb;
+    --shadow-sm: rgba(23,23,23,0.06) 0px 3px 6px;
+    --shadow: rgba(50,50,93,0.15) 0px 20px 40px -20px, rgba(0,0,0,0.06) 0px 12px 24px -12px;
+    --shadow-lg: rgba(50,50,93,0.20) 0px 30px 50px -25px, rgba(0,0,0,0.08) 0px 18px 36px -15px;
+    --radius: 8px;
+    --radius-sm: 6px;
+    --radius-xs: 4px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;
+    color: var(--navy);
+    background: var(--warm-bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    font-size: 15px;
+  }
+  .report-header {
+    background: linear-gradient(135deg, var(--navy) 0%, #0f2240 100%);
+    color: white;
+    padding: 48px 0 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .report-header::after {
+    content: '';
+    position: absolute;
+    top: -60px;
+    right: -80px;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: rgba(37,99,235,0.12);
+    pointer-events: none;
+  }
+  .report-header::before {
+    content: '';
+    position: absolute;
+    bottom: -40px;
+    left: -40px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: rgba(184,134,11,0.08);
+    pointer-events: none;
+  }
+  .header-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 1;
+  }
+  .header-brand {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 12px;
+  }
+  .header-title {
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+  }
+  .header-subtitle {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 20px;
+  }
+  .header-meta {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .header-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.45);
+  }
+  .header-meta-item .dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+  .summary-section {
+    margin-top: -28px;
+    position: relative;
+    z-index: 2;
+  }
+  .summary-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    box-shadow: var(--shadow);
+    margin-bottom: 32px;
+  }
+  .summary-card h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 16px;
+    letter-spacing: -0.3px;
+  }
+  .summary-intro {
+    color: var(--slate);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+  .highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .highlight-item {
+    background: var(--accent-light);
+    border: 1px solid rgba(37,99,235,0.15);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .highlight-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .highlight-text {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--navy);
+    line-height: 1.5;
+  }
+  .highlight-text span {
+    display: block;
+    font-weight: 400;
+    color: var(--slate);
+    font-size: 12px;
+    margin-top: 2px;
+  }
+  .metric-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .metric-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: default;
+  }
+  .metric-card:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+  }
+  .metric-flag {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+  .metric-country {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  .metric-status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+  .status-hot { background: var(--red-light); color: var(--red); }
+  .status-warm { background: var(--amber-light); color: var(--amber); }
+  .status-stable { background: var(--accent-light); color: var(--accent); }
+  .status-cold { background: #f1f5f9; color: var(--slate); }
+  .metric-detail {
+    font-size: 11px;
+    color: var(--slate);
+    margin-top: 8px;
+    line-height: 1.4;
+  }
+  .tabs-section {
+    margin-bottom: 32px;
+  }
+  .tabs-nav {
+    display: flex;
+    gap: 2px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius) var(--radius) 0 0;
+    padding: 4px;
+    overflow-x: auto;
+  }
+  .tab-btn {
+    flex: 1;
+    min-width: 100px;
+    padding: 12px 16px;
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--slate);
+    cursor: pointer;
+    border-radius: var(--radius-xs);
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .tab-btn:hover { background: var(--warm-bg); color: var(--navy); }
+  .tab-btn.active {
+    background: var(--accent);
+    color: white;
+    font-weight: 600;
+  }
+  .tab-panel {
+    display: none;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-top: none;
+    border-radius: 0 0 var(--radius) var(--radius);
+    padding: 28px 32px;
+    box-shadow: var(--shadow-sm);
+  }
+  .tab-panel.active { display: block; }
+  .country-section h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    letter-spacing: -0.2px;
+  }
+  .country-section h3:not(:first-child) {
+    margin-top: 24px;
+  }
+  .info-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .info-list li {
+    font-size: 14px;
+    color: var(--slate-dark);
+    line-height: 1.6;
+    padding: 6px 10px;
+    border-radius: var(--radius-xs);
+    border-left: 3px solid transparent;
+    transition: background 0.15s;
+  }
+  .info-list li:hover { background: var(--warm-bg); }
+  .info-list li.policy { border-left-color: var(--accent); }
+  .info-list li.expansion { border-left-color: var(--green); }
+  .info-list li.demand { border-left-color: var(--amber); }
+  .info-list li.risk { border-left-color: var(--red); }
+  .tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 1px 6px;
+    border-radius: 3px;
+    margin-right: 6px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+  .tag-policy { background: var(--accent-light); color: var(--accent); }
+  .tag-expand { background: var(--green-light); color: var(--green); }
+  .tag-demand { background: var(--amber-light); color: var(--amber); }
+  .tag-risk { background: var(--red-light); color: var(--red); }
+  .source-link {
+    font-size: 11px;
+    color: var(--accent);
+    text-decoration: none;
+    margin-left: 6px;
+    opacity: 0.6;
+    transition: opacity 0.15s;
+  }
+  .source-link:hover { opacity: 1; text-decoration: underline; }
+  .opp-section {
+    margin-bottom: 32px;
+  }
+  .opp-section h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 20px;
+    letter-spacing: -0.3px;
+  }
+  .opp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 16px;
+  }
+  .opp-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow 0.2s;
+    border-top: 3px solid transparent;
+  }
+  .opp-card:hover { box-shadow: var(--shadow); }
+  .opp-card.priority-high { border-top-color: var(--red); }
+  .opp-card.priority-mid { border-top-color: var(--amber); }
+  .opp-card.priority-watch { border-top-color: var(--accent); }
+  .opp-priority {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 9999px;
+    margin-bottom: 10px;
+  }
+  .pri-high { background: var(--red-light); color: var(--red); }
+  .pri-mid { background: var(--amber-light); color: var(--amber); }
+  .pri-watch { background: var(--accent-light); color: var(--accent); }
+  .opp-card h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 6px;
+  }
+  .opp-card .opp-country {
+    font-size: 12px;
+    color: var(--slate);
+    margin-bottom: 10px;
+  }
+  .opp-card .opp-detail {
+    font-size: 13px;
+    color: var(--slate-dark);
+    line-height: 1.6;
+  }
+  .opp-card .opp-action {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .footer {
+    text-align: center;
+    padding: 32px 0;
+    font-size: 12px;
+    color: var(--slate);
+    border-top: 1px solid var(--border);
+    margin-top: 16px;
+  }
+  .footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .footer a:hover { text-decoration: underline; }
+  @media (max-width: 768px) {
+    .report-header { padding: 32px 0 28px; }
+    .header-title { font-size: 24px; }
+    .header-inner, .container { padding: 0 16px; }
+    .metric-row { grid-template-columns: repeat(2, 1fr); }
+    .highlight-grid { grid-template-columns: 1fr; }
+    .opp-grid { grid-template-columns: 1fr; }
+    .tabs-nav { flex-wrap: nowrap; }
+    .tab-btn { min-width: 80px; font-size: 12px; padding: 10px 8px; }
+    .summary-card { padding: 20px 18px; }
+    .tab-panel { padding: 20px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="report-header">
+  <div class="header-inner">
+    <div class="header-brand">West Shore Furniture · ECE Market Intelligence</div>
+    <h1 class="header-title">幼教市场周报</h1>
+    <div class="header-subtitle">ECE Weekly Intelligence Brief — 2026年11月23日至11月27日 · 第29期</div>
+    <div class="header-meta">
+      <div class="header-meta-item"><span class="dot"></span>Coverage: 5 Markets</div>
+      <div class="header-meta-item"><span class="dot"></span>Report Date: 2026-11-27</div>
+      <div class="header-meta-item"><span class="dot"></span>Sources: Daily cron reports (Nov 23 – Nov 27)</div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <!-- EXECUTIVE SUMMARY -->
+  <div class="summary-section">
+    <div class="summary-card">
+      <h2>📋 本周核心发现 Executive Summary</h2>
+      <p class="summary-intro">
+        本周关键词：<strong>并购整合</strong>与<strong>「商业物业改造」开园潮</strong>。🇦🇺 G8 Education 收购案进入排他阶段（Majority Capital $1.967 亿），叠加 OSHC 挂牌出售与创业公司倒闭，行业洗牌加速；🇬🇧 空置商业/零售物业改建幼儿园成为主流趋势，新园集群与私募注资（Foresight → Mulberry Bush）推高采购需求；🇨🇦 ECE 工资冻结余波显现——新设施「建成开不了门」，快速交付方案成为核心卖点；🇸🇬 MindChamps 基金剑指澳洲园所资产、14 项政府资助科技试点明年落地；🇳🇿 薪酬公平裁决与师幼比争议主导政策议程。合规安全升级（英 CCTV 新规将定、澳强制铅检测、新 ECDA 执法趋严、加执照执法）持续支撑家具安全卖点。
+      </p>
+      <div class="highlight-grid">
+        <div class="highlight-item">
+          <div class="highlight-icon">🇦🇺</div>
+          <div class="highlight-text">G8 Education 收购进入排他阶段，行业洗牌加速<span>Majority Capital 溢价 $1.11 亿澳元（$1.967 亿）收购推进中，又一家 OSHC 挂牌出售、悉尼托育创业公司宣告倒闭、Mayfield/Embark 董事会改组——连锁整合与清盘并行，换手园所 6-18 个月内启动标准化翻新，NSW 100 公立托育承诺叠加阳光海岸五层等新建管道持续释放</span></div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon">🇬🇧</div>
+          <div class="highlight-text">「商业物业改造」开园成主流，新建管道密集<span>Worcester 24 托位规划申请、Melton St Francis 新托儿所启用、Mini Mammoths 接手开业、Jelly Babies +43 托位征询（12/1 截止）；Foresight 注资 Mulberry Bush 北英扩张——改造型新园从设计期即需整园配置，接手园所常伴全套翻新</span></div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon">🇸🇬</div>
+          <div class="highlight-text">资本跨境扩张 + 14 项科技试点落地<span>MindChamps 基金约 8,600 万新元剑指澳洲园所资产、LittleLives×SEGi 东盟合作 MOU；AI 排班等政府资助方案明年起试点、学前中心转售换手潮延续——现代化升级与跨境采购双线并进</span></div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon">🇨🇦</div>
+          <div class="highlight-text">ECE 工资冻结拖慢开业，交付节点紧迫<span>新设施「建成开不了门」、Paris 中心开业只能分批招生；St. Malo $170 万扩建动工（2027 年 4 月完工）、SD5 学区新设施开放日、Omemee 教堂改建推进——在建/投用设施密集，快速交付与分批交付方案主攻</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COUNTRY METRIC CARDS -->
+  <div class="metric-row">
+    <div class="metric-card">
+      <div class="metric-flag">🇸🇬</div>
+      <div class="metric-country">新加坡</div>
+      <div class="metric-status status-warm">⚡ ACTIVE</div>
+      <div class="metric-detail">MindChamps 跨境基金 | 14 项科技试点 | 教师不当行为事件 | 东盟 MOU</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-flag">🇬🇧</div>
+      <div class="metric-country">英国</div>
+      <div class="metric-status status-hot">🔥 HOT</div>
+      <div class="metric-detail">物业改造开园潮 | CCTV 新规将定 | 关停/易手持续 | Foresight 注资扩张</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-flag">🇦🇺</div>
+      <div class="metric-country">澳大利亚</div>
+      <div class="metric-status status-hot">🔥 HOT</div>
+      <div class="metric-detail">G8 收购排他 | NSW 100 托育承诺 | 新建管道密集 | 监管 5 项变化</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-flag">🇨🇦</div>
+      <div class="metric-country">加拿大</div>
+      <div class="metric-status status-warm">⚡ ACTIVE</div>
+      <div class="metric-detail">工资冻结余波 | St. Malo 扩建 | SD5 开放日 | 魁省限涨 3%</div>
+    </div>
+    <div class="metric-card">
+      <div class="metric-flag">🇳🇿</div>
+      <div class="metric-country">新西兰</div>
+      <div class="metric-status status-stable">🔵 WATCH</div>
+      <div class="metric-detail">师幼比争议升级 | 薪酬公平裁决 | 全球早教大会 | 168 个师资缺口</div>
+    </div>
+  </div>
+
+  <!-- COUNTRY TABS -->
+  <div class="tabs-section">
+    <div class="tabs-nav">
+      <button class="tab-btn active" onclick="switchTab('sg')">🇸🇬 新加坡</button>
+      <button class="tab-btn" onclick="switchTab('gb')">🇬🇧 英国</button>
+      <button class="tab-btn" onclick="switchTab('au')">🇦🇺 澳大利亚</button>
+      <button class="tab-btn" onclick="switchTab('ca')">🇨🇦 加拿大</button>
+      <button class="tab-btn" onclick="switchTab('nz')">🇳🇿 新西兰</button>
+    </div>
+
+    <!-- ── SG ── -->
+    <div class="tab-panel active" id="panel-sg">
+      <div class="country-section">
+        <h3>🏛️ 政策与科技 Policy &amp; Tech</h3>
+        <ul class="info-list">
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>政府资助 14 项科技方案明年起在幼儿园试点：AI 排班、人脸识别等</strong>：AI 排班工具可将排班时间减半，数字化方案分批落地——ECDA 持续推动园所运营现代化，接待/签到/监控区域的功能改造与配套家具升级值得跟进。
+            <a class="source-link" href="https://www.straitstimes.com/singapore/community/ai-tool-to-halve-rostering-time-among-govt-funded-innovations-for-pre-schools">Straits Times / 联合早报 11/23</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>ECDA 教师工作条件新政：每周至少 2 小时脱离教学用于备课与家长沟通</strong>：非教学时间制度化将增加园所办公/备课空间需求——小空间改造与教师工作区家具是配套切入点。
+            <a class="source-link" href="https://www.channelnewsasia.com/">CNA · 政策背景</a>
+          </li>
+        </ul>
+
+        <h3>🏗️ 新建与扩张 Expansion &amp; Quality</h3>
+        <ul class="info-list">
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>MindChamps 创始人募集约 8,600 万新元（A$1 亿）设立首支幼儿园地产基金，剑指澳洲园所资产 ⭐</strong>：资本跨境入场，被收购园所通常在 6-18 个月内启动标准化翻新与品牌统一配置，采购需求集中释放。
+            <a class="source-link" href="https://www.bloomberg.com/news/articles/2026-11-19/mindchamps-founder-seeks-a-100-million-for-first-preschool-fund">Bloomberg / The Edge 11/19-20</a>
+          </li>
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>LittleLives、Little Lab 与 SEGi College 签署 MOU，探索东盟早教合作</strong>：区域化扩张与师资培训合作升温，东盟市场渗透加速，区域供应商渠道窗口打开。
+            <a class="source-link" href="https://www.media-outreach.com/news/singapore/2026/11/20/502680/littlelives-little-lab-and-segi-college-sign-mou-to-explore-early-childhood-education-collaboration-across-asean/">Media OutReach 11/20</a>
+          </li>
+          <li class="demand">
+            <span class="tag tag-demand">动态</span>
+            <strong>PCF Sparkletots @ Joo Chiat 启动游泳与水上安全试点</strong>：最大托育品牌之一与 Schooling's Swim Academy 合作开课——新课程试点常衍生功能区布置与教具需求。
+            <a class="source-link" href="https://www.straitstimes.com/sport/pcf-sparkletots-joo-chiat-launches-swimming-and-water-safety-pilot-with-schoolings-swim-academy">Straits Times 11/25</a>
+          </li>
+        </ul>
+
+        <h3>🔄 行业整合与风险 Industry Moves &amp; Risk</h3>
+        <ul class="info-list">
+          <li class="risk">
+            <span class="tag tag-risk">风险</span>
+            <strong>连续多起教师不当行为事件引发监管关注</strong>：TOUCH Preschools 教师因粗暴对待 K2 学童被辞退、一名幼师因掌掴自闭症女童被判监禁 3 周、另有教师抓摇女童下巴被开除——ECDA 安全与透明度监管趋严，监控、可视玻璃、软包防撞等安全改造需求上升。
+            <a class="source-link" href="https://www.straitstimes.com/singapore">Straits Times / CNA 11/20-22</a>
+          </li>
+          <li class="demand">
+            <span class="tag tag-demand">动态</span>
+            <strong>学前中心转售潮延续，买家接手后注入新生</strong>：行业换手活跃（另据统计 2023-2025 年每年约 70 所园所关闭，两极分化明显）——新业主接盘后通常 3-6 个月内启动翻新与品牌统一配置。
+            <a class="source-link" href="https://www.straitstimes.com/singapore">Straits Times · 持续</a>
+          </li>
+        </ul>
+
+        <h3>🎯 West Shore 关联分析</h3>
+        <ul class="info-list">
+          <li class="expansion">MindChamps 基金是新加坡最强资本信号：基金落地节奏跟随报道线索，2 周内触达筹备团队与资产管理方，主推「基金级标准化配置包」（按园所规模分级、统一交付、可复制）。</li>
+          <li class="policy">14 项科技试点明年落地：围绕签到/接待/监控区域改造打包「数字化配套空间方案」，与试点园运营方同步布局；教师每周 2 小时非教学时间对应的备课/办公区可作为小单切入点。</li>
+          <li class="risk">合规事件密集期主打安全卖点（圆角、阻燃、稳固性、防夹手、可视性布局）；对转售换手机会建立跟进表，预付款控制应收。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ── GB ── -->
+    <div class="tab-panel" id="panel-gb">
+      <div class="country-section">
+        <h3>🏛️ 政策与补贴 Policy &amp; Funding</h3>
+        <ul class="info-list">
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>政府对幼教场所使用 CCTV 的决定将于明年初公布</strong>：安全硬件合规要求即将明确，或将强制部分区域安装监控——安防设备与可视布局（接待台、透明隔断）配套需求待释放。
+            <a class="source-link" href="https://www.nurseryworld.co.uk/">Nursery World 11/9</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>DfE 发布《School-age childcare guidance for schools》校内课后托育指导</strong>：校办课后托育规范化落地指引，政府/学校采购渠道扩容。
+            <a class="source-link" href="https://www.gov.uk/government/publications/school-age-childcare-guidance-for-schools">GOV.UK 11/20</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>资金面边际改善：DfE 早期教师（EYT）认可奖金每人最高 £4,500 开放申请；MK 议会向 269 家托儿所/保育员分配 £2.9M；Torfaen 所有 2 岁儿童享每周 12.5 小时资助托育</strong>：师资激励与地方补贴并行，园所预算压力略有缓解。
+            <a class="source-link" href="https://www.nurseryworld.co.uk/content/news/early-years-teacher-recognition-payments-who-is-eligible-and-how-to-apply-for-4-500-from-dfe">Nursery World 11/19 · MK Citizen 11/19 · Free Press 11/13</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>CMA 竞争与市场管理局应教育大臣要求调查托育「隐性收费」</strong>：收费透明化审查启动，或影响部分园所定价模式与合规成本。
+            <a class="source-link" href="https://www.gov.uk/">GOV.UK</a>
+          </li>
+        </ul>
+
+        <h3>🏗️ 新建与扩张 Expansion &amp; Quality</h3>
+        <ul class="info-list">
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>「商业物业改造」开园成为主流趋势 ⭐</strong>：越来越多托育机构在空置商业楼/零售物业改造中开园——改造型新园从设计阶段即需整园家具配置，是本周英国最强采购信号。
+            <a class="source-link" href="https://www.nurseryworld.co.uk/">Nursery World 11/13</a>
+          </li>
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>新园集群：Worcester 小学提交 24 托位规划申请、Melton St Francis 新托儿所启用、Craven Arms 的 Mini Mammoths 接替原运营商开业</strong>：规划-开业-接手三类节点各有采购窗口，接手园所常需全套家具重新配置。
+            <a class="source-link" href="https://www.worcesternews.co.uk/news/26757780.plans-submitted-24-place-nursery-worcester-school/">Worcester News / Melton Times / Ludlow Advertiser 11/25</a>
+          </li>
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>Jelly Babies（Weymouth College 内）扩建征询：新增 43 个托位 + 25 个全职岗位（12 月 1 日截止）</strong>；County Durham 一 340 学位托儿集团计划东北部扩张——扩建与连锁扩张并行。
+            <a class="source-link" href="https://www.dorsetecho.co.uk/news/26740603.weymouth-nursery-expansion-create-43-places-25-jobs/">Dorset Echo 11/21 · Yahoo UK 11/10</a>
+          </li>
+          <li class="demand">
+            <span class="tag tag-demand">动态</span>
+            <strong>Foresight 投资 Mulberry Bush Nursery Group，支持英格兰北部扩张</strong>：私募资本注资连锁园，新园管线明确——资本驱动扩张的又一确认信号。
+            <a class="source-link" href="https://www.foresightgroup.eu/">Foresight Group</a>
+          </li>
+        </ul>
+
+        <h3>🔄 行业整合与风险 Industry Moves &amp; Risk</h3>
+        <ul class="info-list">
+          <li class="demand">
+            <span class="tag tag-demand">动态</span>
+            <strong>Savills《Market in Minutes：英国日间托儿市场 2026》发布 + Christie &amp; Co 早教早餐峰会</strong>：市场高度分散、并购活跃、资本持续流入——建议研读报告并借交易中介渠道接触换手园所。
+            <a class="source-link" href="https://www.savills.co.uk/">Savills 11/11 · Christie &amp; Co 11/24</a>
+          </li>
+          <li class="risk">
+            <span class="tag tag-risk">风险</span>
+            <strong>关停潮与合规整顿并行</strong>：剑桥 Outstanding 资产 The Wendy House 易手、Denton 的 Jungle Junction 在 Ofsted 严厉检查后永久关闭、威尔士 Rhayader 运营 14 年后关闭、苏格兰 Dunblane 关闭咨询获批、南泰恩赛德 STANLEY 宣布关闭前涨价、Cosy Toes 集团 4 园全部被 Ofsted 暂停——行业两极分化加剧。
+            <a class="source-link" href="https://www.bbc.co.uk/news/articles/cw8r7kljvee8o">BBC / Christie &amp; Co / County Times 11/19-24</a>
+          </li>
+        </ul>
+
+        <h3>🎯 West Shore 关联分析</h3>
+        <ul class="info-list">
+          <li class="expansion">物业改造开园潮是英国第一优先：与改造项目的设计/施工方建立前置合作，提供「旧楼改造整园配置图」（动线、消防间距、软装一体化）；Worcester / Jelly Babies 等在建项目 2 周内建档报价，Jelly Babies 12/1 征询截止前递交合作意向。</li>
+          <li class="expansion">借 Savills 报告数据与 Christie &amp; Co 交易圈道接触连锁买方——换手后 3-6 个月是翻新预算窗口，主推「新业主快速焕新包」；Foresight/Mulberry Bush 扩张管线按季度跟踪新园选址。</li>
+          <li class="risk">Cosy Toes 后 Ofsted 整顿 + CCTV 新规：主打安全合规卖点（圆角、阻燃、稳固、可视性），为整改园所准备合规改造清单式报价，CCTV 决定公布即定向推送。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ── AU ── -->
+    <div class="tab-panel" id="panel-au">
+      <div class="country-section">
+        <h3>🔄 行业整合与风险 Industry Moves &amp; Risk</h3>
+        <ul class="info-list">
+          <li class="demand">
+            <span class="tag tag-demand">动态</span>
+            <strong>G8 Education（ASX:GEM）收购案进入排他阶段：Majority Capital 溢价 $1.11 亿澳元（$1.967 亿）收购 ⭐</strong>：澳洲最大幼教集团之一易手在即；另 AFR 报道又一家 OSHC 课后托管企业挂牌出售、悉尼一家托育创业公司宣告倒闭（「不可持续」）——行业整合与洗牌加速，连锁换手 = 标准化翻新窗口。
+            <a class="source-link" href="https://www.afr.com/">Business News Australia 11/12 · AFR 11/24 · Daily Telegraph 11/25</a>
+          </li>
+          <li class="demand">
+            <span class="tag tag-demand">动态</span>
+            <strong>Mayfield Childcare 股东大会 + Embark Early Education 推动董事会改组</strong>：上市运营商治理动荡；Embark 在补贴带动出勤率下继续扩大中心组合——治理变动期常伴随设施投资决策重排。
+            <a class="source-link" href="https://thesector.com.au/article/mayfield-embark-board-spill-shareholder-meeting">The Sector 11/25 · Kalkine 11/23</a>
+          </li>
+        </ul>
+
+        <h3>🏛️ 政策与合规 Policy &amp; Compliance</h3>
+        <ul class="info-list">
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>儿童监管规则迎来 5 项重要变化</strong>：涉及师生比与监督要求，园所须重新评估合规安排——空间布局与家具配置标准或随之调整。
+            <a class="source-link" href="https://newscop.com.au/">NewsCop 11/24</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>新州「working towards」过渡条款 2027/1/1 到期</strong>：小型服务机构必须聘用注册早教教师（ECT）——人力成本上升、行业或加速整合。
+            <a class="source-link" href="https://thesector.com.au/article/nsw-ect-studying-educators-small-services-2027">The Sector</a>
+          </li>
+          <li class="risk">
+            <span class="tag tag-risk">风险</span>
+            <strong>Broken Hill 托儿中心纳入强制铅检测</strong>：新州因铅污染风险强制检测托儿中心，可能引发设施整改与家具更新需求。
+            <a class="source-link" href="https://www.abc.net.au/news">ABC News 11/25</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>《儿童优先宣言》签署 + 呼吁制定全澳托儿营养国家标准</strong>：早教列入国家优先议程，合规标准趋严（含餐区/厨房配置要求）；ACECQA 执法行动翻倍、更新国家 ECEC 战略劳动力仪表盘。
+            <a class="source-link" href="https://thesector.com.au/">The Sector 11/10 · News-Medical 11/12</a>
+          </li>
+        </ul>
+
+        <h3>🏗️ 新建与扩张 Expansion &amp; Quality</h3>
+        <ul class="info-list">
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>NSW 州长承诺连任后新开 100 个公立长日托中心，Start Strong 补助金开放申请</strong>：近年最大政府直接建园计划，政府项目付款确定性高。
+            <a class="source-link" href="https://www.nsw.gov.au/">ABC News 11/13 · NSW Government 11/14</a>
+          </li>
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>新建管道密集：阳光海岸拟建五层早教中心、布里斯班北区滨海综合体含托儿中心、Fassifern（Hoya Road）规划新建、Adelaide Crows 俱乐部合作托儿中心</strong>：四类新建项目均在规划/建设阶段，整园家具配置需求可提前介入。
+            <a class="source-link" href="https://www.sunshinecoastnews.com.au/">Sunshine Coast News 11/17 · Courier Mail 11/23 · Fassifern Guardian 11/18 · Club Management 11/18</a>
+          </li>
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>Little Scholars Augustine Heights（Bellbird Park）11 月 23 日正式开园</strong>：昆州 Ipswich 新园招收 6 周龄至学龄前儿童，新园全配需求落地样本。
+            <a class="source-link" href="https://localipswichnews.com.au/news/little-scholars-augustine-heights/">Local Ipswich News 11/23</a>
+          </li>
+        </ul>
+
+        <h3>📈 需求与趋势 Demand &amp; Trends</h3>
+        <ul class="info-list">
+          <li class="demand">
+            <span class="tag tag-demand">趋势</span>
+            <strong>KindiCare Excellence Awards 2026 揭晓</strong>：西悉尼 Uniting Airlie Preschool 满分夺冠「全澳最佳」——高标准园所环境配置参考标杆，可提炼产品应用案例。
+            <a class="source-link" href="https://thesector.com.au/article/kindicare-excellence-awards-2026-winners">The Sector / Daily Telegraph 11/23</a>
+          </li>
+          <li class="risk">
+            <span class="tag tag-risk">风险</span>
+            <strong>中心数量快速增长引专家担忧供给失衡（SMH「商业托儿撞墙」）</strong>：扩张与盈利压力拉锯，价格竞争或加剧；北领地 3 个偏远社区托儿设施关闭。
+            <a class="source-link" href="https://www.smh.com.au/">SMH 11/10-15 · ABC 11/23</a>
+          </li>
+          <li class="demand">
+            <span class="tag tag-demand">趋势</span>
+            <strong>「Child Care Demand」市场情报平台上线</strong>：区域托育供需数据工具，可用于评估需求缺口与选址——建议纳入市场开拓工具箱。
+            <a class="source-link" href="https://thesector.com.au/article/child-care-demand-market-intelligence-platform">The Sector 11/26</a>
+          </li>
+        </ul>
+
+        <h3>🎯 West Shore 关联分析</h3>
+        <ul class="info-list">
+          <li class="expansion">G8 收购是澳洲换手翻新第一窗口：交易完成后 6-18 个月内连锁标准化配置需求集中释放，提前对接 G8 采购体系与 Majority Capital 资产管理方，主推「集团级标准化配置包」（分级、统一交付、可复制）。</li>
+          <li class="expansion">NSW 100 公立托育 + 四个新建项目建跟踪表（选举与招标节点预警）：阳光海岸五层项目体量最大，设计阶段介入出整园配置图与投标资质；政府项目主推分批交付、稳健付款条件方案。</li>
+          <li class="risk">供给过剩与倒闭警示下主打高性价比产品线；铅检测/监管 5 项变化对应「合规整改清单式报价」；对财务承压运营商收紧账期，防清盘坏账。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ── CA ── -->
+    <div class="tab-panel" id="panel-ca">
+      <div class="country-section">
+        <h3>🏛️ 政策与补贴 Policy &amp; Funding</h3>
+        <ul class="info-list">
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>安省 ECE 工资冻结余波持续：新设施因招不到人「建成开不了门」⭐</strong>：行业高管公开批评省政府工资冻结政策，新建托儿设施因招聘困难无法启用；Paris 新托儿中心开业但只能分批招生——新园开业节奏与家具交付节点被迫推迟。
+            <a class="source-link" href="https://www.granthaven.com/post/paris-child-care-sounds-alarm-over-provincial-wage-freeze-for-early-childhood-educators">Grant Haven Media 11/24-26 · CHCH 11/4</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>魁省 2027 年补贴托育费涨幅上限定为 3%</strong>：CPE 及补贴机构费率受限——家长负担受控、托位需求稳定，但压缩机构采购预算空间。
+            <a class="source-link" href="https://childcarecanada.org/documents/child-care-news/fee-increases-quebec-daycare-centres-capped-3-2027">CBC / Childcare Canada 11/25</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>CWELCC 资金模式调整：North Perth 出现约 20 万加元缺口；Cobden 错过申请截止期、31 个规划托位流失</strong>：$10-a-day 计划进入「资金收紧、地方承压」阶段，政府资金驱动项目的申请窗口期短。
+            <a class="source-link" href="https://www.thespec.com/news/canada/north-perth-projects-200k-deficit-in-federal-provincial-childcare-funding/article_00e69cf8-9c1d-5504-b9b0-e61a85c8c15b.html">The Spec · Inside Ottawa Valley 11/17</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>Highlands Childcare Group（安省 Gooderham 高地）加入联邦 $10-a-day 计划</strong>：费用显著下降、补贴增加，运营扩张信号。
+            <a class="source-link" href="https://www.frequencynews.ca/news/highlands-childcare-group-now-in-federal-childcare-program-with-lower-fees-more-support/">Frequency News 11/20</a>
+          </li>
+        </ul>
+
+        <h3>🏗️ 新建与扩张 Expansion &amp; Quality</h3>
+        <ul class="info-list">
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>曼省 St. Malo：Garderie de Bambins $170 万扩建动工，新增 24 个学前托位，2027 年 4 月完工</strong>：CWELCC 专项补助出资，等候名单超 100 个家庭——明确家具采购节点，适合 Q1 报价。
+            <a class="source-link" href="https://www.thecarillon.com/local/2026/11/21/1-7m-expansion-underway-in-st-malo">The Carillon 11/21</a>
+          </li>
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>BC 省 SD5 学区新托育设施举办开放日（Cranbrook 11/20）；Ocean Man 第一民族托儿设施正式开业（11/20）；温哥华 Little Mountain 社区中心火灾 3 年后新址重开（含托育）</strong>：近期投用设施集中，家具交付与补货窗口密集。
+            <a class="source-link" href="https://www.cranbrookdailytownsman.com/">Cranbrook Daily Townsman · CTV · CBC 11/20-21</a>
+          </li>
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>改建项目持续推进：Omemee 教堂改建托儿（Compass，11/25）、Hanmer 前 École St. Joseph 校舍改建托儿所+体操馆、Hamilton 托育扩建+员工住房项目放行</strong>：既有物业改幼教趋势（与英国同频），整园配置需求明确。
+            <a class="source-link" href="https://www.thepeterboroughexaminer.com/news/compass-moves-forward-with-project/article_45254eee-75a8-543a-89e8-939ff849c9a7.html">Peterborough Examiner 11/25 · Sudbury News · The Spec 11/20</a>
+          </li>
+        </ul>
+
+        <h3>⚠️ 风险与合规 Risk &amp; Compliance</h3>
+        <ul class="info-list">
+          <li class="risk">
+            <span class="tag tag-risk">风险</span>
+            <strong>卡尔加里一托育中心因儿童无人看管 15 分钟被处试用期执照</strong>：阿省执照合规执法趋严。
+            <a class="source-link" href="https://calgary.ctvnews.ca/">CTV 11/25</a>
+          </li>
+          <li class="risk">
+            <span class="tag tag-risk">风险</span>
+            <strong>大温生活工资升至 $28.55/小时，托育从业者远低于此线</strong>：全国托育用工荒与薪资压力是本周主旋律，人力成本持续挤压园所利润与采购预算。
+            <a class="source-link" href="https://thinkpol.ca/2026/11/24/metro-vancouvers-living-wage-rises-to-28-55-cashiers-cooks-and-child-care-workers-are-paid-far-less/">ThinkPol 11/24</a>
+          </li>
+        </ul>
+
+        <h3>🎯 West Shore 关联分析</h3>
+        <ul class="info-list">
+          <li class="expansion">交付节点是加拿大本周核心：St. Malo（2027 年 4 月完工）本月内出 Q1 报价并锁定交付档期；SD5 / Omemee / Little Mountain 等投用设施即时触达补货；安省 12/31 建设大限延续，对落后项目主推「快速交付方案」（现货+短交期、交付承诺写入报价）。</li>
+          <li class="policy">工资冻结与资金收紧并存：对新开园主打「分批交付、按招生节奏配货」方案匹配分批招生模式；CWELCC 承压地区主推高性价比产品线与灵活付款。</li>
+          <li class="risk">改建项目（教堂/校舍）占比高：准备「旧建筑改造配置图」（异形空间、动线、消防）作为差异化方案；执照执法趋严强化安全合规卖点；提醒客户关注拨款窗口期（Cobden 错过截止的教训）。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ── NZ ── -->
+    <div class="tab-panel" id="panel-nz">
+      <div class="country-section">
+        <h3>🏛️ 政策与劳工 Policy &amp; Labour</h3>
+        <ul class="info-list">
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>高等法院裁定政府薪酬公平（pay equity）改革「不公正」，工人一方胜诉</strong>：幼教教师/教师助理薪酬公平诉求重回议程，总理称「交由下届政府处理」——行业人力成本与拨款谈判不确定性加大。
+            <a class="source-link" href="https://www.rnz.co.nz/news/politics/2690550/workers-celebrate-court-ruling-on-government-s-pay-equity-changes">RNZ 11/19-23 · Te Ao Māori News 11/22</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>「Put children first」：主要利益团体向下一届政府提出 ECE 诉求</strong>：大选后政策走向（含拟转移 ECE 监管职能、警方审查新规）值得关注。
+            <a class="source-link" href="https://www.nzherald.co.nz/">NZ Herald 11/23</a>
+          </li>
+          <li class="policy">
+            <span class="tag tag-policy">政策</span>
+            <strong>教育部顾问支出五年翻倍至 $12M；教育部长被指无视暂停学习支持削减的请求</strong>：公共教育经费收紧信号，ECE 拨款走向待观察。
+            <a class="source-link" href="https://www.thepost.co.nz/">The Post 11/16 · Newsroom 11/19</a>
+          </li>
+        </ul>
+
+        <h3>📈 需求与趋势 Demand &amp; Trends</h3>
+        <ul class="info-list">
+          <li class="risk">
+            <span class="tag tag-risk">风险</span>
+            <strong>师幼比（ratio）规则混乱危及儿童安全，教师集体发声</strong>：NZEI 称许多机构误解师幼比规则、人手不足——若监管收紧将影响班级空间布局、隔断与家具配置合规。
+            <a class="source-link" href="https://www.rnz.co.nz/news/education/2737521/children-s-safety-compromised-by-ratio-confusion-says-early-childhood-teachers">RNZ 11/22 · The Press 11/10</a>
+          </li>
+          <li class="demand">
+            <span class="tag tag-demand">趋势</span>
+            <strong>全球早教大会在但尼丁举行，挑战主流幼教理念</strong>：自然/户外教育理念升温，或影响园所环境与自然材质家具需求取向。
+            <a class="source-link" href="https://www.odt.co.nz/">Otago Daily Times 11/18</a>
+          </li>
+          <li class="demand">
+            <span class="tag tag-demand">趋势</span>
+            <strong>南岛幼儿园将海洋环保纳入课程</strong>：自然与可持续主题课程潮流，相关主题教具/布置需求可关注；《Education Gazette》显示 168 个早教岗位在招，师资持续紧缺。
+            <a class="source-link" href="https://gazette.education.govt.nz/">What's On Invers 11/23 · Education Gazette</a>
+          </li>
+        </ul>
+
+        <h3>🏗️ 改建 Conversion</h3>
+        <ul class="info-list">
+          <li class="expansion">
+            <span class="tag tag-expand">扩建</span>
+            <strong>怀卡托废弃 Bader 学校将改建为托儿中心</strong>：闲置校舍转 ECE 用途，改建后有整园家具配置需求——本周 NZ 唯一新建/改建线索。
+            <a class="source-link" href="https://www.nzherald.co.nz/">Waikato Times 11/6</a>
+          </li>
+        </ul>
+
+        <h3>🎯 West Shore 关联分析</h3>
+        <ul class="info-list">
+          <li class="policy">薪酬公平裁决若推高工资成本，园所采购预算将进一步承压——新西兰主打高性价比与耐用产品线，报价突出总拥有成本（TCO）与长质保。</li>
+          <li class="expansion">Bader 改建 + 师幼比可能修订是仅有的两个配置触点：改建项目提前介入整园方案；若师幼比收紧，第一时间推送「合规空间重组方案」（可移动隔断、分区收纳、灵活布局家具）。</li>
+          <li class="demand">早教大会与海洋课程主题反映自然/可持续理念抬头——木质、自然材质、环保系列作为新西兰市场差异化卖点；维持日报信源跟踪（OECE NZ 403 待修复），关注大选后政策落地。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPPORTUNITY MATRIX: 8 cards = 3 HIGH / 3 MEDIUM / 2 WATCH -->
+  <div class="opp-section">
+    <h2>🎯 本周商机矩阵 Opportunity Matrix</h2>
+    <div class="opp-grid">
+      <div class="opp-card priority-high">
+        <div class="opp-priority pri-high">🔴 高优先级 HIGH</div>
+        <h4>澳大利亚 — G8 Education 收购排他：连锁换手翻新窗口</h4>
+        <div class="opp-country">🇦🇺 澳大利亚 · 全国（ASX:GEM）</div>
+        <div class="opp-detail">Majority Capital 溢价 $1.11 亿澳元（$1.967 亿）收购 G8 Education 进入排他协议；AFR 报道又一家 OSHC 课后托管企业挂牌出售；悉尼托育创业公司宣告倒闭（「不可持续」）；Mayfield/Embark 董事会改组——行业整合、治理动荡与清盘并行。</div>
+        <div class="opp-action">→ 2 周内经 ASX 公告与行业媒体线索触达 G8 采购体系与 Majority Capital 资产管理方，主推「集团级标准化配置包」（分级、统一交付、可复制）；建立换手园所跟进表，并以高性价比线应对倒闭清盘的二手市场冲击。</div>
+      </div>
+
+      <div class="opp-card priority-high">
+        <div class="opp-priority pri-high">🔴 高优先级 HIGH</div>
+        <h4>英国 — 「商业物业改造」开园潮 + 新园集群</h4>
+        <div class="opp-country">🇬🇧 英国 · 英格兰 / 威尔士</div>
+        <div class="opp-detail">Nursery World 确认空置商业/零售物业改建幼儿园成主流趋势；Worcester 24 托位规划申请、Melton St Francis 新托儿所启用、Craven Arms 的 Mini Mammoths 接手开业、Jelly Babies（Weymouth College）+43 托位/+25 岗位征询（12 月 1 日截止）；Foresight 注资 Mulberry Bush Nursery Group 北英扩张。</div>
+        <div class="opp-action">→ Jelly Babies 征询截止前递交合作意向并锁定扩建配置单；与改造项目设计/施工方建立前置合作，提供「旧楼改造整园配置图」（动线、消防间距、软装一体化）；Mini Mammoths 等接手园所主推「新业主快速焕新包」。</div>
+      </div>
+
+      <div class="opp-card priority-high">
+        <div class="opp-priority pri-high">🔴 高优先级 HIGH</div>
+        <h4>加拿大 — 工资冻结下的交付节点集群</h4>
+        <div class="opp-country">🇨🇦 加拿大 · ON / MB / BC</div>
+        <div class="opp-detail">安省 ECE 工资冻结余波——新设施「建成开不了门」、Paris 中心分批招生、12/31 建设大限延续；St. Malo Garderie de Bambins $170 万扩建动工（+24 托位，2027 年 4 月完工，CWELCC 出资，候补 100+ 家庭）；SD5 学区新设施开放日（Cranbrook）；Omemee 教堂改建推进；温哥华 Little Mountain 新址重开。</div>
+        <div class="opp-action">→ 本月内对 St. Malo 出 Q1 报价并锁定 2027 年春季交付档期；SD5 / Omemee / Little Mountain 等投用设施即时触达补货；安省落后项目主推「快速交付方案」（现货+短交期、交付承诺写入报价），分批交付匹配分批招生。</div>
+      </div>
+
+      <div class="opp-card priority-mid">
+        <div class="opp-priority pri-mid">🟡 中优先级 MEDIUM</div>
+        <h4>澳大利亚 — NSW 100 公立托育 + 新建管道</h4>
+        <div class="opp-country">🇦🇺 澳大利亚 · NSW / QLD / SA</div>
+        <div class="opp-detail">NSW 州长承诺连任后新开 100 个公立 long day care（Start Strong 长日托补助金开放申请）；阳光海岸拟建五层早教中心、布里斯班北区滨海综合体含托儿中心、Fassifern（Hoya Road）规划新建、Adelaide Crows 俱乐部合作托儿中心；Little Scholars Augustine Heights 11/23 开园。</div>
+        <div class="opp-action">→ 建立 NSW 建园计划跟踪表（选举与招标节点预警）；阳光海岸五层等大型项目设计阶段介入，提前出整园配置图与投标资质；政府项目主推分批交付与稳健付款条件报价。</div>
+      </div>
+
+      <div class="opp-card priority-mid">
+        <div class="opp-priority pri-mid">🟡 中优先级 MEDIUM</div>
+        <h4>新加坡 — MindChamps 跨境基金 + 14 项科技试点</h4>
+        <div class="opp-country">🇸🇬 新加坡 → 🇦🇺 澳洲 · 全国</div>
+        <div class="opp-detail">MindChamps 创始人募集约 8,600 万新元（A$1 亿）首支幼儿园地产基金剑指澳洲园所资产；LittleLives、Little Lab 与 SEGi College 签 MOU 探索东盟合作；政府资助 14 项科技方案（AI 排班减半排班时间、人脸识别等）明年起试点；PCF Sparkletots 试点游泳与水上安全课程。</div>
+        <div class="opp-action">→ 经报道线索触达 MindChamps 基金筹备团队/资产管理方，主推「基金级标准化配置包」；围绕科技试点的签到/接待/监控区改造打包「数字化配套空间方案」；东盟 MOU 渠道探索区域代理合作。</div>
+      </div>
+
+      <div class="opp-card priority-mid">
+        <div class="opp-priority pri-mid">🟡 中优先级 MEDIUM</div>
+        <h4>英国 — 合规改造与政策资金窗口</h4>
+        <div class="opp-country">🇬🇧 英国 · 全国</div>
+        <div class="opp-detail">政府对幼教场所使用 CCTV 的决定将于明年初公布（或将强制安装）；CMA 应教育大臣要求调查托育「隐性收费」；DfE 校内课后托育指导发布；EYT 认可奖金 £4,500、MK £2.9M 分配至 269 家供应商、Torfaen 2 岁儿童资助扩容；Cosy Toes 集团 4 园全部被 Ofsted 暂停，整顿持续。</div>
+        <div class="opp-action">→ 提前准备「安全合规改造清单式报价」（监控可视布局、软包防撞、圆角阻燃家具），CCTV 决定公布即定向推送整改园所；对合规整顿中的集团园所（如 Cosy Toes 系）建档，复业翻新时优先转化。</div>
+      </div>
+
+      <div class="opp-card priority-watch">
+        <div class="opp-priority pri-watch">🔵 关注 WATCH</div>
+        <h4>新西兰 — 师幼比修订风险 + 薪酬公平裁决</h4>
+        <div class="opp-country">🇳🇿 新西兰 · 全国</div>
+        <div class="opp-detail">师幼比（ratio）规则混乱危及儿童安全，NZEI 与教师集体发声，若监管收紧将影响班级空间布局与家具合规；高等法院裁定政府薪酬公平改革「不公正」，教师/教师助理薪酬诉求重回议程、交由下届政府处理；Bader 学校改建托儿中心推进；168 个早教岗位在招、师资紧缺。</div>
+        <div class="opp-action">→ 准备「合规空间重组方案」（可移动隔断、分区收纳、灵活布局），师幼比修订落地即定向推送；Bader 改建项目提前介入整园方案；产品主打木质自然/环保系列 + TCO 话术应对人力成本挤压。</div>
+      </div>
+
+      <div class="opp-card priority-watch">
+        <div class="opp-priority pri-watch">🔵 关注 WATCH</div>
+        <h4>加拿大 — CWELCC 资金收紧与预算承压</h4>
+        <div class="opp-country">🇨🇦 加拿大 · ON / QC</div>
+        <div class="opp-detail">CWELCC 资金模式调整，North Perth 出现约 20 万加元缺口；Cobden 错过申请截止期、31 个规划托位流失；魁省 2027 年补贴托育费涨幅上限 3%（压缩机构预算）；Renfrew 因失去拨款取消建设计划；大温生活工资升至 $28.55/小时而托育从业者远低于此线；卡尔加里一中心因儿童无人看管被处试用期执照。</div>
+        <div class="opp-action">→ 对 CWELCC 承压地区主推高性价比产品线与灵活付款（租赁/分期）；提醒客户紧盯拨款窗口期（Cobden 教训），主动提供「资金申请-采购排期」联动时间表；执照执法趋严强化安全合规卖点。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <p>West Shore Furniture · ECE Market Intelligence · <a href="https://westshorefurniture.com">westshorefurniture.com</a></p>
+    <p style="margin-top: 6px;">Report #29 · 2026年11月23日至11月27日 · Data sources: Daily cron reports (Nov 23 – Nov 27), Blogwatcher RSS, Gov.uk/DfE/Ofsted, ECDA, MSF SG, OECE NZ, Childcare Canada, The Sector AU, ACECQA, AFR, RNZ, CBC</p>
+  </div>
+</div>
+
+<script>
+function switchTab(id) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById('panel-' + id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
